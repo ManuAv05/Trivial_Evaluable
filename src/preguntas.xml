@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trivia>
+    <pregunta>
+        <enunciado>Cual es la capital de Francia?</enunciado>
+        <opA>Madrid</opA>
+        <opB>Paris</opB>
+        <opC>Londres</opC>
+        <opD>Roma</opD>
+        <correcta>b</correcta>
+    </pregunta>
+    <pregunta>
+        <enunciado>En que anio llego el hombre a la Luna?</enunciado>
+        <opA>1959</opA>
+        <opB>1975</opB>
+        <opC>1969</opC>
+        <opD>1980</opD>
+        <correcta>c</correcta>
+    </pregunta>
+    <pregunta>
+        <enunciado>Cual es el oceano mas grande del mundo?</enunciado>
+        <opA>Atlantico</opA>
+        <opB>Indico</opB>
+        <opC>Artico</opC>
+        <opD>Pacifico</opD>
+        <correcta>d</correcta>
+    </pregunta>
+    <pregunta>
+        <enunciado>Quien pinto la Mona Lisa?</enunciado>
+        <opA>Picasso</opA>
+        <opB>Leonardo da Vinci</opB>
+        <opC>Van Gogh</opC>
+        <opD>Miguel Angel</opD>
+        <correcta>b</correcta>
+    </pregunta>
+    <pregunta>
+        <enunciado>Cual es el planeta mas grande del Sistema Solar?</enunciado>
+        <opA>Marte</opA>
+        <opB>Saturno</opB>
+        <opC>Neptuno</opC>
+        <opD>Jupiter</opD>
+        <correcta>d</correcta>
+    </pregunta>
+</trivia>
